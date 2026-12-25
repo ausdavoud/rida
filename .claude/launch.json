@@ -1,0 +1,4 @@
+{ "version": "0.0.1", "configurations": [
+  { "name": "rida", "runtimeExecutable": "npm", "runtimeArgs": ["run", "dev"], "port": 4321 },
+  { "name": "rida-built", "runtimeExecutable": "npm", "runtimeArgs": ["start"], "port": 4321 }
+] }

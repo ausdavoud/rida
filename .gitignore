@@ -1,0 +1,6 @@
+dist/
+node_modules/
+settings.json
+__pycache__/
+.DS_Store
+package-lock.json
