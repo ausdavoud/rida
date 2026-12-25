@@ -1,6 +1,7 @@
 {
   "name": "rida",
   "private": true,
+  "license": "AGPL-3.0-only",
   "type": "module",
   "scripts": {
     "start": "vite build && node server.js",

@@ -140,6 +140,12 @@ To save uploading the voice for every passage, `/speak` may answer with an `X-Vo
 - **Audio files.** *Load saved audio* only takes files that Rida saved, because they carry a list of which words are at which second.
 - **Single words.** The voice model does not report when it says each word, so the place inside a sentence is worked out from the sound and can be off by a word.
 
-## Licences of the models
+## Licence
 
-OmniVoice's code is Apache 2.0, but its **model weights are CC-BY-NC: non-commercial use only**. Nell and Otis are synthetic voices made with OmniVoice, not recordings of people.
+Copyright © 2026 ausdavoud. Rida is free software under the [GNU Affero General Public License, version 3](LICENSE). You may use, change and share it. If you pass it on, or let others use a changed version over the internet, you have to offer them the source code under the same licence.
+
+Not everything here falls under it:
+
+- The components in `src/components/ui` come from [shadcn/ui](https://github.com/shadcn-ui/ui/blob/main/LICENSE.md), copyright © shadcn, under the MIT licence.
+- OmniVoice's code is Apache 2.0, but its **model weights are CC-BY-NC: non-commercial use only**.
+- Nell and Otis (`public/voices`) and `test/omnivoice.wav` were made with those weights, so treat them as non-commercial too. They are synthetic voices, not recordings of people.
